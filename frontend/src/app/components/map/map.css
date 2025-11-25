@@ -1,0 +1,58 @@
+/* .page-container se encarga del fondo y la animación. */
+/* Esta clase organiza el contenido específico de la página del mapa. */
+.map-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.map-header {
+  text-align: center;
+  max-width: 800px;
+}
+
+.map-title {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #d2e00f 0%, #d4eb08 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.map-subtitle {
+  font-size: 1.15rem;
+  color: #c1c4cc;
+  line-height: 1.6;
+}
+
+.map-iframe-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.map-iframe {
+  position: absolute;
+  top: -15px; /* Oculta la barra de Google */
+  left: 0;
+  width: 100%;
+  height: calc(100% + 55px);
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .map-title {
+    font-size: 2.25rem;
+  }
+  .map-subtitle {
+    font-size: 1rem;
+  }
+}

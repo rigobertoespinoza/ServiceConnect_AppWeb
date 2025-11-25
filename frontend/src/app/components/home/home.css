@@ -1,0 +1,40 @@
+/* Los estilos de fondo y animación ahora son globales. */
+/* Este archivo solo contiene estilos para el contenido interno. */
+
+.home-content {
+  max-width: 800px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.home-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(90deg, #e9ec17 0%, #cc990b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.home-description {
+  font-size: 1.2rem;
+  color: #c7cace;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2.5rem;
+  }
+  .home-description {
+    font-size: 1.1rem;
+  }
+}

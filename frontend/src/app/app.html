@@ -1,0 +1,57 @@
+<div class="app-container">
+  
+  <header *ngIf="isLoggedIn$ | async" class="app-header">
+    
+    <div class="logo-container">
+      <img src="assets/Imagenes/logo.png" alt="" class="logo-img">
+    </div>
+
+    <div class="input">
+      
+      <a class="value" routerLink="/inicio" routerLinkActive="active-link">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 22V12H15V22M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>Inicio</span>
+      </a>
+      
+      <a class="value" routerLink="/servicios" routerLinkActive="active-link">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M10.2 3.8 12 2l1.8 1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="m6.2 20.2 1.8-1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M14.8 3.8 12 2l-1.8 1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="m17.8 20.2-1.8-1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="m2 12 1.8-1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="m20 12-1.8-1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3.8 6.2 2 8l1.8 1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="m20.2 17.8 1.8-1.8" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>Servicios</span>
+      </a>
+      
+      <a class="value" routerLink="/mapa" routerLinkActive="active-link">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="12" cy="10" r="3" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>Mapa</span>
+      </a>
+
+    </div>
+
+    <div class="auth-controls">
+      <button class="Btn" (click)="logout()">
+        <div class="sign"><svg viewBox="0 0 512 512"><path d="M377.9 105.9L500.7 228.7c7.2 7.2 11.3 17.1 11.3 27.3s-4.1 20.1-11.3 27.3L377.9 406.1c-6.4 6.4-15 9.9-24 9.9c-18.7 0-33.9-15.2-33.9-33.9l0-62.1-128 0c-17.7 0-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32l128 0 0-62.1c0-18.7 15.2-33.9 33.9-33.9c9 0 17.6 3.6 24 9.9zM160 96L96 96c-17.7 0-32 14.3-32 32l0 256c0 17.7 14.3 32 32 32l64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-64 0c-53 0-96-43-96-96L0 128C0 75 43 32 96 32l64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32z"></path></svg></div>
+        <div class="text">Salir</div>
+      </button>
+    </div>
+    
+  </header>
+
+  <main class="content-area">
+    <router-outlet></router-outlet>
+  </main>
+
+  <app-footer *ngIf="isLoggedIn$ | async"></app-footer>
+</div>

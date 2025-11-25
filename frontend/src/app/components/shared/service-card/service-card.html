@@ -1,0 +1,26 @@
+<div class="card">
+  <div class="card__shine"></div>
+  <div class="card__glow"></div>
+
+  <div class="card__content">
+    
+    <span class="card__badge">{{ provider.service | titlecase }}</span>
+    
+    <div class="card__image"></div>
+    
+    <div class="card__text">
+      <h3 class="card__title">{{ provider.name }}</h3>
+      <p class="card__description">{{ provider.address }}</p>
+    </div>
+    
+    <div class="card__footer">
+      <span class="card__price">Contacto</span>
+      
+      <a href="tel:{{ provider.phone }}" class="card__button">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4.75 3.75C4.75 3.33579 5.08579 3 5.5 3H8.5C8.91421 3 9.25 3.33579 9.25 3.75C9.25 5.82661 9.68052 7.84493 10.4938 9.69171C10.7411 10.2649 10.5358 10.9238 10.0231 11.239L7.84302 12.639C9.44755 15.6811 11.8189 18.0524 14.861 19.657L16.261 17.4769C16.5762 16.9642 17.2351 16.7589 17.8083 17.0062C19.6551 17.8195 21.6734 18.25 23.75 18.25C24.1642 18.25 24.5 18.5858 24.5 19V22C24.5 22.4142 24.1642 22.75 23.75 22.75C12.8368 22.75 4.75 14.6632 4.75 3.75Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,17 @@
+.site-footer {
+  background-color: #01050a;
+  color: #ffffff; 
+  padding: 1.5rem; 
+  text-align: center; 
+  margin-top: auto; 
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.9em;
+}

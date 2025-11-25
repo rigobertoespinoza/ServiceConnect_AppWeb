@@ -1,0 +1,31 @@
+<div class="page-container">
+  <div class="services-container">
+    <h2>¿Qué servicio estás buscando?</h2>
+    
+    <div class="service-selection">
+      <button *ngFor="let service of serviceTypes" (click)="findProviders(service)" 
+              [class.active]="service === selectedService">
+        {{ service | titlecase }}
+      </button>
+    </div>
+
+    <div *ngIf="providers.length > 0" class="results-container">
+      <h3>Resultados para {{ selectedService | titlecase }}</h3>
+      <div class="cards-grid">
+        <app-service-card 
+          *ngFor="let provider of providers" 
+          [provider]="provider"
+          (click)="zoomIn(provider)">
+        </app-service-card>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="zoom-overlay" *ngIf="zoomedProvider" (click)="zoomOut()">
+  <app-service-card 
+    class="zoomed-card"
+    [provider]="zoomedProvider"
+    (click)="$event.stopPropagation()">
+  </app-service-card>
+</div>

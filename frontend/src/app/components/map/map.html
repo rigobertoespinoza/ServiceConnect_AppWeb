@@ -1,0 +1,17 @@
+<div class="page-container map-layout">
+  <div class="map-header">
+    <h1 class="map-title">Mapa de Servicios</h1>
+    <p class="map-subtitle">
+      Explora y encuentra los servicios que necesites en Ciudad Valles. Haz clic en los marcadores para ver los detalles.
+    </p>
+  </div>
+  <div class="map-iframe-wrapper">
+    <iframe
+      class="map-iframe"
+      [src]="safeMapUrl"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</div>
